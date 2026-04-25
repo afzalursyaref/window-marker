@@ -1,0 +1,12 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.swiftpm/
+
+# XcodeGen — project file is regenerable from project.yml
+WindowMarker.xcodeproj/
+
+# macOS
+.DS_Store

@@ -1,0 +1,47 @@
+name: WindowMarker
+options:
+  bundleIdPrefix: com.afzalursyaref
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    ENABLE_HARDENED_RUNTIME: NO
+    DEAD_CODE_STRIPPING: YES
+
+targets:
+  WindowMarker:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources
+    resources:
+      - path: Resources
+        excludes: ["Info.plist"]
+    info:
+      path: Resources/Info.plist
+      properties:
+        CFBundleName: WindowMarker
+        CFBundleDisplayName: Window Marker
+        CFBundleIdentifier: com.afzalursyaref.WindowMarker
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundlePackageType: APPL
+        LSMinimumSystemVersion: "14.0"
+        LSUIElement: true
+        NSHumanReadableCopyright: ""
+        NSAppleEventsUsageDescription: "Window Marker membutuhkan izin untuk mendeteksi dan mengaktifkan window aplikasi lain."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.afzalursyaref.WindowMarker
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Resources/Info.plist
+        ENABLE_PREVIEWS: YES
+        SWIFT_OBJC_BRIDGING_HEADER: ""
